@@ -7,7 +7,7 @@
    Con '' la herramienta aparece como "Próximamente en GitHub".
    ========================================================= */
 (function () {
-  const GITHUB_ORG = 'https://github.com/ENBIDIA';
+  const GITHUB_ORG = 'https://github.com/enbidia';
   const REPOS = {
     hpv: GITHUB_ORG + '/HPV-PipeSeq',
     primercheck: GITHUB_ORG + '/PrimerChecker',
