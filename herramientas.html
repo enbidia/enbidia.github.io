@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Herramientas · ENBIDIA</title>
+<meta name="description" content="Herramientas bioinformáticas de ENBIDIA: HPV-PipeSeq, PrimerCheck e IMAP-Calc. Código e instrucciones en GitHub.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js"></script>
+</head>
+<body data-page="herramientas">
+
+<div class="page-banner"><div class="container">
+  <div>
+    <div class="crumbs"><a href="index.html">Inicio</a> / Herramientas</div>
+    <h1>Herramientas bioinformáticas</h1>
+    <p>Desarrolladas en ENBIDIA. Se instalan y ejecutan en tu propio equipo; el código y las instrucciones están en GitHub.</p>
+  </div>
+</div></div>
+
+<section class="block" style="padding-top:40px">
+  <div class="container">
+    <div class="grid g3 tools">
+      <div class="tool-card">
+        <div class="head"><span class="ic-w" data-icon="dna"></span><div><h3>HPV-PipeSeq</h3><div class="tag">Nextflow · Oxford Nanopore</div></div></div>
+        <div class="body">
+          <p class="muted" style="margin:0">Genotipado de VPH a partir de lecturas de amplicones del gen L1.</p>
+          <ul><li>Recorte de adaptadores y primers, y filtro por calidad y longitud</li><li>Mapeo contra un panel de 224 referencias de VPH</li><li>Consenso con Medaka y clasificación de riesgo oncogénico</li><li>Entrada: FASTQ por barcode y hoja de muestras</li><li>Salida: reporte general, técnico y uno por paciente</li><li>Requiere: Nextflow y Docker o Apptainer</li></ul>
+        </div>
+        <div class="foot"><a class="btn solid" data-repo="hpv">Ver en GitHub</a><a class="btn" href="ejemplos/hpv-pipeseq/hpv_pipeline_report.html">Reporte general</a><a class="btn" href="ejemplos/hpv-pipeseq/hpv_pipeline_report_technical.html">Reporte técnico</a></div>
+      </div>
+      <div class="tool-card">
+        <div class="head dark"><span class="ic-w" data-icon="primer"></span><div><h3>PrimerCheck</h3><div class="tag">Python · MAFFT</div></div></div>
+        <div class="body">
+          <p class="muted" style="margin:0">Validación <i>in silico</i> de primers y esquemas completos contra cientos o miles de genomas virales.</p>
+          <ul><li>Porcentaje de secuencias con unión predicha por primer</li><li>Mismatches y su distancia al extremo 3'</li><li>Amplicones inferidos y distribución por año y país</li><li>Entrada: secuencias (FASTA o GenBank) y primers (FASTA, TSV o BED)</li><li>Salida: reporte interactivo y tablas</li><li>Requiere: Python, numpy y MAFFT, en macOS o Linux</li></ul>
+        </div>
+        <div class="foot"><a class="btn solid" data-repo="primercheck">Ver en GitHub</a><a class="btn" href="ejemplos/primercheck/report.html">Reporte de ejemplo</a></div>
+      </div>
+      <div class="tool-card">
+        <div class="head"><span class="ic-w" data-icon="calc"></span><div><h3>IMAP-Calc</h3><div class="tag">Página web local · Illumina</div></div></div>
+        <div class="body">
+          <p class="muted" style="margin:0">Calculadora para la preparación de librerías Illumina Microbial Amplicon Prep (IMAP) de influenza A.</p>
+          <ul><li>Volúmenes de cada etapa con margen de pipeteo configurable</li><li>Mapa de placa editable y cinco sets de índices</li><li>Diluciones y carga para el MiSeq v2</li><li>Entrada: hoja de muestras e índices</li><li>Salida: protocolo y hoja de trabajo en PDF, y SampleSheet.csv</li><li>Requiere: solo un navegador</li></ul>
+        </div>
+        <div class="foot"><a class="btn solid" data-repo="imap">Ver en GitHub</a></div>
+      </div>
+    </div>
+    <p class="muted" style="font-size:13px">Los reportes de ejemplo los generó cada herramienta a partir de datos simulados.</p>
+
+    <div class="section-title" style="margin-top:56px"><div><div class="kicker">Cómo funciona</div><h2>Del repositorio al resultado</h2></div></div>
+    <div class="grid g4">
+      <div class="card icon-card"><div class="ic">1</div><h3>Abre el repositorio</h3><p>El README de cada herramienta explica qué hace, qué necesita y qué archivos recibe.</p></div>
+      <div class="card icon-card"><div class="ic">2</div><h3>Instala</h3><p>Clona o descarga el repositorio y prepara el entorno indicado (Docker, conda o solo el navegador).</p></div>
+      <div class="card icon-card"><div class="ic">3</div><h3>Ejecuta en tu equipo</h3><p>Usa los parámetros por defecto o ajústalos. HPV-PipeSeq y PrimerCheck también corren en un clúster con SLURM.</p></div>
+      <div class="card icon-card"><div class="ic">4</div><h3>Revisa el resultado</h3><p>Abre los reportes en el navegador y usa las tablas y archivos que genera cada herramienta.</p></div>
+    </div>
+
+    <div class="section-title" style="margin-top:56px" id="docs"><div><div class="kicker">Documentación</div><h2>Preguntas frecuentes</h2></div></div>
+    <div class="grid g2">
+      <div class="card"><h3>¿Puedo ejecutar los análisis en esta página?</h3><p>No. Este sitio es informativo: cada herramienta se instala y se ejecuta en tu equipo o en el clúster de tu institución.</p></div>
+      <div class="card"><h3>¿Qué pasa con mis datos?</h3><p>Este sitio no recibe archivos. Las herramientas trabajan con tus datos en el equipo donde las ejecutas.</p></div>
+      <div class="card"><h3>¿Necesito una cuenta de GitHub?</h3><p>No para ver o descargar un repositorio público. Sí para reportar un fallo o proponer cambios.</p></div>
+      <div class="card"><h3>¿Con qué licencia se distribuyen?</h3><p>HPV-PipeSeq usa la licencia AGPL-3.0. Para las demás, consulta el repositorio de cada una.</p></div>
+      <div class="card"><h3>¿Cómo reporto un fallo o una sugerencia?</h3><p>Abre un <i>issue</i> en el repositorio e incluye la versión, el comando que usaste y el mensaje de error: <a data-repo="hpv" data-path="/issues">HPV-PipeSeq</a> · <a data-repo="primercheck" data-path="/issues">PrimerCheck</a>. No adjuntes datos de pacientes.</p></div>
+      <div class="card"><h3>¿Sirven para uso clínico?</h3><p>Son herramientas de investigación. Los resultados debe interpretarlos personal calificado y no sustituyen un diagnóstico clínico.</p></div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

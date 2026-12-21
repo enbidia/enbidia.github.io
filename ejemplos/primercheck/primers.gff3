@@ -1,0 +1,50 @@
+##gff-version 3
+##sequence-region REF_TEST 1 9000
+REF_TEST	primercheck	region	41	740	95.19	+	.	ID=amp_AMP01;Name=AMP01;pool=Pool 1;pct_predicted_ok=95.19
+REF_TEST	primercheck	region	641	1340	95.0	+	.	ID=amp_AMP02;Name=AMP02;pool=Pool 2;pct_predicted_ok=95.0
+REF_TEST	primercheck	region	1241	1940	96.33	+	.	ID=amp_AMP03;Name=AMP03;pool=Pool 1;pct_predicted_ok=96.33
+REF_TEST	primercheck	region	1841	2540	89.0	+	.	ID=amp_AMP04;Name=AMP04;pool=Pool 2;pct_predicted_ok=89.0
+REF_TEST	primercheck	region	2441	3140	95.67	+	.	ID=amp_AMP05 (TEST);Name=AMP05 (TEST);pool=Pool 1;pct_predicted_ok=95.67
+REF_TEST	primercheck	region	2471	3100	0.0	+	.	ID=amp_AMP05 (OTHER);Name=AMP05 (OTHER);pool=Pool 1;pct_predicted_ok=0.0
+REF_TEST	primercheck	region	3041	3740	97.33	+	.	ID=amp_AMP06;Name=AMP06;pool=Pool 2;pct_predicted_ok=97.33
+REF_TEST	primercheck	region	3641	4340	97.67	+	.	ID=amp_AMP07;Name=AMP07;pool=Pool 1;pct_predicted_ok=97.67
+REF_TEST	primercheck	region	4241	4940	63.33	+	.	ID=amp_AMP08;Name=AMP08;pool=Pool 2;pct_predicted_ok=63.33
+REF_TEST	primercheck	region	4841	5540	96.33	+	.	ID=amp_AMP09;Name=AMP09;pool=Pool 1;pct_predicted_ok=96.33
+REF_TEST	primercheck	region	5441	6140	95.0	+	.	ID=amp_AMP10;Name=AMP10;pool=Pool 2;pct_predicted_ok=95.0
+REF_TEST	primercheck	region	6041	6740	96.67	+	.	ID=amp_AMP11;Name=AMP11;pool=Pool 1;pct_predicted_ok=96.67
+REF_TEST	primercheck	region	6641	7340	96.33	+	.	ID=amp_AMP12;Name=AMP12;pool=Pool 2;pct_predicted_ok=96.33
+REF_TEST	primercheck	region	7241	7940	98.67	+	.	ID=amp_AMP13;Name=AMP13;pool=Pool 1;pct_predicted_ok=98.67
+REF_TEST	primercheck	region	7841	8540	97.33	+	.	ID=amp_AMP14;Name=AMP14;pool=Pool 2;pct_predicted_ok=97.33
+REF_TEST	primercheck	primer_binding_site	41	62	97.78	+	.	ID=TEST_01_LEFT_1;Name=TEST_01_LEFT_1;sequence=AAATAGTAAACCATTTTACGGA;amplicon=AMP01;pct_perfect=97.78;pct_predicted_ok=97.78;pct_3prime_mm=0.37;evaluable=270
+REF_TEST	primercheck	primer_binding_site	641	662	96.67	+	.	ID=TEST_02_LEFT_1;Name=TEST_02_LEFT_1;sequence=CTTGTCGCGGCTGATGAATTTG;amplicon=AMP02;pct_perfect=96.67;pct_predicted_ok=96.67;pct_3prime_mm=1.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	719	740	97.0	-	.	ID=TEST_01_RIGHT_1;Name=TEST_01_RIGHT_1;sequence=TCATTAAGCCCAACAGGATGTT;amplicon=AMP01;pct_perfect=97.0;pct_predicted_ok=97.0;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	1241	1262	98.33	+	.	ID=TEST_03_LEFT_1;Name=TEST_03_LEFT_1;sequence=TACTGCCCTCTCTGTTTCTCTT;amplicon=AMP03;pct_perfect=98.33;pct_predicted_ok=98.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	1253	1274	99.33	+	.	ID=TEST_03_LEFT_2;Name=TEST_03_LEFT_2;sequence=TGTTTCTCTTAAGGGACGTCGA;amplicon=AMP03;pct_perfect=99.33;pct_predicted_ok=99.33;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	1319	1340	98.0	-	.	ID=TEST_02_RIGHT_1;Name=TEST_02_RIGHT_1;sequence=ATATCGCTCGTCTATTGGCCCT;amplicon=AMP02;pct_perfect=98.0;pct_predicted_ok=98.0;pct_3prime_mm=1.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	1841	1862	89.67	+	.	ID=TEST_04_LEFT_1;Name=TEST_04_LEFT_1;sequence=ATTCAAATTCCTGCTAAACGTA;amplicon=AMP04;pct_perfect=89.67;pct_predicted_ok=89.67;pct_3prime_mm=8.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	1919	1940	98.0	-	.	ID=TEST_03_RIGHT_1;Name=TEST_03_RIGHT_1;sequence=CACAAATCGCCCATGGACATCG;amplicon=AMP03;pct_perfect=98.0;pct_predicted_ok=98.0;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	2441	2462	97.0	+	.	ID=TEST_05_LEFT_1;Name=TEST_05_LEFT_1;sequence=GCCGGCATGCAAGTTACAGGTG;amplicon=AMP05 (TEST);pct_perfect=97.0;pct_predicted_ok=97.0;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	2471	2492	0.0	+	.	ID=OTHER_05_LEFT_1;Name=OTHER_05_LEFT_1;sequence=AGTACTGAACACCACTGAGCAG;amplicon=AMP05 (OTHER);pct_perfect=0.0;pct_predicted_ok=0.0;pct_3prime_mm=100.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	2519	2540	99.33	-	.	ID=TEST_04_RIGHT_1;Name=TEST_04_RIGHT_1;sequence=GTTACAAAATTAGAGACCTCTA;amplicon=AMP04;pct_perfect=99.33;pct_predicted_ok=99.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3041	3062	99.67	+	.	ID=TEST_06_LEFT_1;Name=TEST_06_LEFT_1;sequence=CGTCCCCATTCCGAGAACTGGT;amplicon=AMP06;pct_perfect=99.67;pct_predicted_ok=99.67;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3079	3100	0.0	-	.	ID=OTHER_05_RIGHT_1;Name=OTHER_05_RIGHT_1;sequence=CGTGGACAATTAACACCAGACC;amplicon=AMP05 (OTHER);pct_perfect=0.0;pct_predicted_ok=0.0;pct_3prime_mm=100.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3119	3140	98.67	-	.	ID=TEST_05_RIGHT_1;Name=TEST_05_RIGHT_1;sequence=TTGGGGAGTTGACCCAGGTAGA;amplicon=AMP05 (TEST);pct_perfect=98.67;pct_predicted_ok=98.67;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3641	3662	98.33	+	.	ID=TEST_07_LEFT_1;Name=TEST_07_LEFT_1;sequence=ATGAGCGCGAGTGGTGGATGGC;amplicon=AMP07;pct_perfect=98.33;pct_predicted_ok=98.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3704	3725	98.33	-	.	ID=TEST_06_RIGHT_alt;Name=TEST_06_RIGHT_alt;sequence=CATCCCCAGCAGCTATTCATAA;amplicon=AMP06;pct_perfect=98.33;pct_predicted_ok=98.33;pct_3prime_mm=1.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	3719	3740	97.67	-	.	ID=TEST_06_RIGHT_1;Name=TEST_06_RIGHT_1;sequence=GCCACTGATATTTGGCATCCCC;amplicon=AMP06;pct_perfect=97.67;pct_predicted_ok=97.67;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	4241	4262	99.67	+	.	ID=TEST_08_LEFT_1;Name=TEST_08_LEFT_1;sequence=TATCACTACCCACGTTTTTTGC;amplicon=AMP08;pct_perfect=99.67;pct_predicted_ok=99.67;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	4319	4340	99.33	-	.	ID=TEST_07_RIGHT_1;Name=TEST_07_RIGHT_1;sequence=TAGACCGGGACTACTCGTAAAT;amplicon=AMP07;pct_perfect=99.33;pct_predicted_ok=99.33;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	4841	4862	98.33	+	.	ID=TEST_09_LEFT_1;Name=TEST_09_LEFT_1;sequence=CTTTGATGATCGTGTACACTCT;amplicon=AMP09;pct_perfect=98.33;pct_predicted_ok=98.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	4849	4871	97.67	+	.	ID=TEST_09_LEFT_ALT1;Name=TEST_09_LEFT_ALT1;sequence=ATCGTGTACACTCTCCAAAGCAT;amplicon=AMP09;pct_perfect=97.67;pct_predicted_ok=97.67;pct_3prime_mm=1.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	4919	4940	63.67	-	.	ID=TEST_08_RIGHT_1;Name=TEST_08_RIGHT_1;sequence=ATCTGTGAGGGGCGTTTGCAGC;amplicon=AMP08;pct_perfect=63.67;pct_predicted_ok=63.67;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	5441	5462	97.67	+	.	ID=TEST_10_LEFT_1;Name=TEST_10_LEFT_1;sequence=CGTGCTGGTTTGGTTTAAAGTA;amplicon=AMP10;pct_perfect=97.67;pct_predicted_ok=97.67;pct_3prime_mm=1.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	5519	5540	98.0	-	.	ID=TEST_09_RIGHT_1;Name=TEST_09_RIGHT_1;sequence=TCGACGCCTGCAAGTAGCGTTT;amplicon=AMP09;pct_perfect=98.0;pct_predicted_ok=98.0;pct_3prime_mm=0.67;evaluable=300
+REF_TEST	primercheck	primer_binding_site	6041	6062	97.67	+	.	ID=TEST_11_LEFT_1;Name=TEST_11_LEFT_1;sequence=CTATCGCTTAGTATCACACGGG;amplicon=AMP11;pct_perfect=97.67;pct_predicted_ok=97.67;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	6119	6140	97.33	-	.	ID=TEST_10_RIGHT_1;Name=TEST_10_RIGHT_1;sequence=CTGCTGGATAACTACCGAGACG;amplicon=AMP10;pct_perfect=97.33;pct_predicted_ok=97.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	6641	6662	98.33	+	.	ID=TEST_12_LEFT_1;Name=TEST_12_LEFT_1;sequence=TCTCTGTTGTCACGGAGCGCTA;amplicon=AMP12;pct_perfect=98.33;pct_predicted_ok=98.33;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	6719	6740	99.0	-	.	ID=TEST_11_RIGHT_1;Name=TEST_11_RIGHT_1;sequence=AGGGCACATTCTCGGGCACTGT;amplicon=AMP11;pct_perfect=99.0;pct_predicted_ok=99.0;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	7241	7262	99.67	+	.	ID=TEST_13_LEFT_1;Name=TEST_13_LEFT_1;sequence=CCTTTCCAGTTGCCGGCCGTAC;amplicon=AMP13;pct_perfect=99.67;pct_predicted_ok=99.67;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	7319	7340	98.0	-	.	ID=TEST_12_RIGHT_1;Name=TEST_12_RIGHT_1;sequence=TGGAGCCTTGGGGGTGCGCTGC;amplicon=AMP12;pct_perfect=98.0;pct_predicted_ok=98.0;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	7841	7862	99.33	+	.	ID=TEST_14_LEFT_1;Name=TEST_14_LEFT_1;sequence=TCGTACTAGTTCCAATCCTCTT;amplicon=AMP14;pct_perfect=99.33;pct_predicted_ok=99.33;pct_3prime_mm=0.0;evaluable=300
+REF_TEST	primercheck	primer_binding_site	7919	7940	99.0	-	.	ID=TEST_13_RIGHT_1;Name=TEST_13_RIGHT_1;sequence=GGCGCAAGCCATGGACTTAAAT;amplicon=AMP13;pct_perfect=99.0;pct_predicted_ok=99.0;pct_3prime_mm=0.33;evaluable=300
+REF_TEST	primercheck	primer_binding_site	8519	8540	98.0	-	.	ID=TEST_14_RIGHT_1;Name=TEST_14_RIGHT_1;sequence=GTGTGCTGGCATCATTAGGCCG;amplicon=AMP14;pct_perfect=98.0;pct_predicted_ok=98.0;pct_3prime_mm=0.67;evaluable=300

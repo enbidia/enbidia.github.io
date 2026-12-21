@@ -1,0 +1,8 @@
+type	name	pool	pct_predicted	reasons
+primer	OTHER_05_LEFT_1	Pool 1	0.0	unión predicha en 0.0 % de las secuencias evaluables
+primer	OTHER_05_RIGHT_1	Pool 1	0.0	unión predicha en 0.0 % de las secuencias evaluables
+primer	TEST_08_RIGHT_1	Pool 2	63.67	unión predicha en 63.7 % de las secuencias evaluables
+primer	TEST_04_LEFT_1	Pool 2	89.67	unión predicha en 89.7 % de las secuencias evaluables; mismatch a ≤ 2 bases del extremo 3' en 8.3 % de las secuencias
+amplicon	AMP05 (OTHER)	Pool 1	0.0	amplificación predicha en 0.0 % de las secuencias evaluables; primer limitante: OTHER_05_LEFT_1 (0.0 % de unión predicha)
+amplicon	AMP08	Pool 2	63.33	amplificación predicha en 63.3 % de las secuencias evaluables; primer limitante: TEST_08_RIGHT_1 (63.7 % de unión predicha)
+amplicon	AMP04	Pool 2	89.0	amplificación predicha en 89.0 % de las secuencias evaluables; primer limitante: TEST_04_LEFT_1 (89.7 % de unión predicha)
